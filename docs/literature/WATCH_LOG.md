@@ -211,3 +211,148 @@ was verified to hold before proposing it (zero candidate artifacts under
   completions, which is a different and narrower thing.
 
 
+## Automated pool drop -- 2026-12-07
+
+> **Unvetted, machine-appended -- nothing here is registered.** These are
+> arXiv search hits that named a surface mechanism in a watched primary
+> category, listed for triage. No paper here has been read, no result is
+> quoted, and no intervention family, maturity label, or gate is touched
+> (`README.md`, rule 7). Curate anything real into a dated curated section
+> under the rules, or delete this drop if it adds nothing.
+
+- window: last 14 day(s) | surfaced: 66 | new: 58 | already in the log: 8 | off-scope: 23
+- source: `.github/workflows/literature-watch.yml` (`watch.py --append-log`: the primary-category gate plus the surface-term screen)
+
+### training-methods
+
+- **Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows** -- `arXiv:2612.07744v1` -- 2026-12-04 -- cs.LG -- matched: pretraining, reinforcement learning, fine-tuning
+  - https://arxiv.org/abs/2612.07744
+- **MOST: Model Merging via Orthogonal Space Transformation** -- `arXiv:2612.07596v1` -- 2026-12-04 -- cs.LG -- matched: fine-tuning
+  - https://arxiv.org/abs/2612.07596
+- **GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning** -- `arXiv:2612.07143v1` -- 2026-12-04 -- cs.LG -- matched: optimizer, fine-tuning
+  - https://arxiv.org/abs/2612.07143
+- **Critical Batch Size for LLM Policy Optimization** -- `arXiv:2612.07110v1` -- 2026-12-04 -- cs.LG -- matched: pretraining, post-training
+  - https://arxiv.org/abs/2612.07110
+
+### compression
+
+- **Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements** -- `arXiv:2612.07891v1` -- 2026-12-04 -- cs.LG -- matched: low-rank
+  - https://arxiv.org/abs/2612.07891
+- **Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts** -- `arXiv:2612.07748v1` -- 2026-12-04 -- cs.LG -- matched: kv-cache
+  - https://arxiv.org/abs/2612.07748
+- **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving** -- `arXiv:2612.07603v1` -- 2026-12-04 -- cs.LG -- matched: quantiz, kv cache, compress
+  - https://arxiv.org/abs/2612.07603
+- **Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing** -- `arXiv:2612.07427v1` -- 2026-12-04 -- cs.LG -- matched: prun
+  - https://arxiv.org/abs/2612.07427
+- **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale** -- `arXiv:2612.07395v1` -- 2026-12-04 -- cs.LG -- matched: compress
+  - https://arxiv.org/abs/2612.07395
+- **Embedding Metagenomes via Parameter-Efficient Fine-Tuning** -- `arXiv:2612.07352v1` -- 2026-12-04 -- cs.LG -- matched: low-rank
+  - https://arxiv.org/abs/2612.07352
+- **GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity** -- `arXiv:2612.07329v1` -- 2026-12-04 -- cs.CV -- matched: compress
+  - https://arxiv.org/abs/2612.07329
+- **PairFlow: Joint Distribution-Guided Dataset Distillation for Image Restoration** -- `arXiv:2612.07327v1` -- 2026-12-04 -- cs.CV -- matched: compress
+  - https://arxiv.org/abs/2612.07327
+- **Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving** -- `arXiv:2612.07060v1` -- 2026-12-04 -- cs.CV -- matched: compress
+  - https://arxiv.org/abs/2612.07060
+- **CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition** -- `arXiv:2612.06841v1` -- 2026-12-04 -- cs.CV -- matched: compress
+  - https://arxiv.org/abs/2612.06841
+- **EBM: Evolving Belief Memory for Continual Learning Agents** -- `arXiv:2612.06712v1` -- 2026-12-04 -- cs.AI -- matched: compress
+  - https://arxiv.org/abs/2612.06712
+- **From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge** -- `arXiv:2612.06692v1` -- 2026-12-04 -- cs.CV -- matched: quantiz, prun
+  - https://arxiv.org/abs/2612.06692
+- **High-Probability Generalization Analysis of LoRA Training by SGD** -- `arXiv:2612.06649v1` -- 2026-12-03 -- cs.LG -- matched: low-rank
+  - https://arxiv.org/abs/2612.06649
+- **Efficient Latent Planning with Pretrained Encoders** -- `arXiv:2612.06637v1` -- 2026-12-03 -- cs.CV -- matched: compress
+  - https://arxiv.org/abs/2612.06637
+- **Low-Cost Post-Training for Faster Pointing in Generalist VLMs** -- `arXiv:2612.06627v1` -- 2026-12-03 -- cs.CV -- matched: low-rank
+  - https://arxiv.org/abs/2612.06627
+- **Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments** -- `arXiv:2612.06559v1` -- 2026-12-03 -- cs.LG -- matched: compress
+  - https://arxiv.org/abs/2612.06559
+- **Hybrid ACNs: Unifying Auto-Compressing and Residual Architectures** -- `arXiv:2612.06527v1` -- 2026-12-03 -- cs.LG -- matched: compress
+  - https://arxiv.org/abs/2612.06527
+
+### peft-adapters
+
+- **Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality** -- `arXiv:2612.07921v1` -- 2026-12-04 -- cs.CL -- matched: lora, adapter
+  - https://arxiv.org/abs/2612.07921
+- **Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts** -- `arXiv:2612.07830v1` -- 2026-12-04 -- cs.CL -- matched: lora
+  - https://arxiv.org/abs/2612.07830
+- **Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits** -- `arXiv:2612.07676v1` -- 2026-12-04 -- cs.LG -- matched: lora
+  - https://arxiv.org/abs/2612.07676
+- **Cross-Modal Repair: Words Alone Reduce Measured Misalignment on Images in a Vision-Language Model** -- `arXiv:2612.06584v1` -- 2026-12-03 -- cs.CV -- matched: lora, adapter
+  - https://arxiv.org/abs/2612.06584
+
+### distillation
+
+- **VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling** -- `arXiv:2612.07534v1` -- 2026-12-04 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.07534
+- **ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models** -- `arXiv:2612.07358v1` -- 2026-12-04 -- cs.LG -- matched: distil
+  - https://arxiv.org/abs/2612.07358
+- **Sphere Encoders for One-Step Text-to-Image Generation** -- `arXiv:2612.06311v1` -- 2026-12-03 -- cs.CV -- matched: distil
+  - https://arxiv.org/abs/2612.06311
+- **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator** -- `arXiv:2612.06298v1` -- 2026-12-03 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.06298
+- **RAPID: How to distill models in-domain (fast)** -- `arXiv:2612.06138v1` -- 2026-12-03 -- cs.CV -- matched: distillation
+  - https://arxiv.org/abs/2612.06138
+- **Source-Free Cross-Domain Continual Learning via Orthogonal Sharpness-Aware Vision Language Models** -- `arXiv:2612.05443v1` -- 2026-12-03 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.05443
+- **GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs** -- `arXiv:2612.05204v1` -- 2026-12-03 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.05204
+- **Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank** -- `arXiv:2612.05081v1` -- 2026-12-03 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.05081
+- **Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning** -- `arXiv:2612.04106v1` -- 2026-12-02 -- cs.CL -- matched: distillation
+  - https://arxiv.org/abs/2612.04106
+- **Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule** -- `arXiv:2612.04455v1` -- 2026-12-02 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.04455
+
+### efficient-inference
+
+- **HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem** -- `arXiv:2612.06748v1` -- 2026-12-04 -- cs.DC -- matched: latency
+  - https://arxiv.org/abs/2612.06748
+- **HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding** -- `arXiv:2612.06227v1` -- 2026-12-03 -- cs.LG -- matched: speculative decoding, drafter
+  - https://arxiv.org/abs/2612.06227
+- **Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs** -- `arXiv:2612.05711v1` -- 2026-12-03 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.05711
+- **UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum** -- `arXiv:2612.05426v1` -- 2026-12-03 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.05426
+- **SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding** -- `arXiv:2612.05210v1` -- 2026-12-03 -- cs.LG -- matched: speculative decoding
+  - https://arxiv.org/abs/2612.05210
+- **Native Draft Architectures for Speculative Decoding in the Coding Era** -- `arXiv:2612.05048v1` -- 2026-12-03 -- cs.LG -- matched: speculative decoding, draft model, drafter, latency, serving
+  - https://arxiv.org/abs/2612.05048
+- **Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters** -- `arXiv:2612.04974v1` -- 2026-12-03 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.04974
+- **The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding** -- `arXiv:2612.04869v1` -- 2026-12-03 -- cs.LG -- matched: speculative decoding, draft model, drafter, serving
+  - https://arxiv.org/abs/2612.04869
+- **Confidence-Driven Incremental Modality Selection for Efficient Inference with Large Multimodal Models** -- `arXiv:2612.04662v1` -- 2026-12-02 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.04662
+
+### evaluation-integrity
+
+- **Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation** -- `arXiv:2612.07594v1` -- 2026-12-04 -- cs.CL -- matched: judge
+  - https://arxiv.org/abs/2612.07594
+- **From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades** -- `arXiv:2612.06384v1` -- 2026-12-03 -- cs.AI -- matched: judge
+  - https://arxiv.org/abs/2612.06384
+- **Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks** -- `arXiv:2612.05682v1` -- 2026-12-03 -- cs.AI -- matched: llm judge
+  - https://arxiv.org/abs/2612.05682
+- **DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting** -- `arXiv:2612.05203v1` -- 2026-12-03 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.05203
+- **What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA** -- `arXiv:2612.04322v1` -- 2026-12-02 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.04322
+- **What Survives Preregistered Testing in Multi-Agent Handoffs?** -- `arXiv:2612.04274v1` -- 2026-12-02 -- cs.AI -- matched: llm judge
+  - https://arxiv.org/abs/2612.04274
+- **AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges** -- `arXiv:2612.04124v1` -- 2026-12-02 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.04124
+- **Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes** -- `arXiv:2612.02380v1` -- 2026-12-01 -- cs.LG -- matched: llm judge, leaderboard
+  - https://arxiv.org/abs/2612.02380
+- **Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge** -- `arXiv:2612.01547v1` -- 2026-12-01 -- cs.CL -- matched: llm judge, annotat
+  - https://arxiv.org/abs/2612.01547
+- **One Construct, Many Names: Synonyms Yield Divergent LLM Judgements** -- `arXiv:2612.00597v1` -- 2026-12-01 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.00597
+- **SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs** -- `arXiv:2612.00337v1` -- 2026-11-30 -- cs.AI -- matched: llm judge, contamination, evaluator
+  - https://arxiv.org/abs/2612.00337
+- **Agreement With Humans Is Not a Property of the Judge** -- `arXiv:2611.39969v1` -- 2026-11-29 -- cs.LG -- matched: llm judge, annotat
+  - https://arxiv.org/abs/2611.39969
+- **DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City** -- `arXiv:2611.39889v1` -- 2026-11-29 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2611.39889
+- **GameSWE: Evaluating Coding Agents in Live Game Runtimes** -- `arXiv:2611.39516v1` -- 2026-11-29 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2611.39516
