@@ -211,3 +211,174 @@ was verified to hold before proposing it (zero candidate artifacts under
   completions, which is a different and narrower thing.
 
 
+## Automated pool drop -- 2026-12-28
+
+> **Unvetted, machine-appended -- nothing here is registered.** These are
+> arXiv search hits that named a surface mechanism in a watched primary
+> category, listed for triage. No paper here has been read, no result is
+> quoted, and no intervention family, maturity label, or gate is touched
+> (`README.md`, rule 7). Curate anything real into a dated curated section
+> under the rules, or delete this drop if it adds nothing.
+
+- window: last 14 day(s) | surfaced: 78 | new: 71 | already in the log: 7 | off-scope: 11
+- source: `.github/workflows/literature-watch.yml` (`watch.py --append-log`: the primary-category gate plus the surface-term screen)
+
+### training-methods
+
+- **Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning** -- `arXiv:2612.41298v1` -- 2026-12-24 -- cs.LG -- matched: reinforcement learning
+  - https://arxiv.org/abs/2612.41298
+- **Nesterov Policy Optimization** -- `arXiv:2612.41057v1` -- 2026-12-24 -- cs.LG -- matched: reinforcement learning
+  - https://arxiv.org/abs/2612.41057
+- **Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents** -- `arXiv:2612.40924v1` -- 2026-12-24 -- cs.LG -- matched: reinforcement learning
+  - https://arxiv.org/abs/2612.40924
+- **Group Advantage-Invariance Policy Optimization** -- `arXiv:2612.40728v1` -- 2026-12-24 -- cs.LG -- matched: post-training, rlvr, reinforcement learning
+  - https://arxiv.org/abs/2612.40728
+- **Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization** -- `arXiv:2612.40446v1` -- 2026-12-24 -- cs.LG -- matched: optimizer
+  - https://arxiv.org/abs/2612.40446
+
+### compression
+
+- **Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints** -- `arXiv:2612.41198v1` -- 2026-12-24 -- cs.LG -- matched: prun
+  - https://arxiv.org/abs/2612.41198
+- **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models** -- `arXiv:2612.41143v1` -- 2026-12-24 -- cs.LG -- matched: kv cache
+  - https://arxiv.org/abs/2612.41143
+- **PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models** -- `arXiv:2612.41052v1` -- 2026-12-24 -- cs.LG -- matched: quantiz
+  - https://arxiv.org/abs/2612.41052
+- **How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips** -- `arXiv:2612.40897v1` -- 2026-12-24 -- cs.LG -- matched: quantiz, bit-width
+  - https://arxiv.org/abs/2612.40897
+- **MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization** -- `arXiv:2612.40738v1` -- 2026-12-24 -- cs.LG -- matched: quantiz
+  - https://arxiv.org/abs/2612.40738
+- **Beyond Ranking: How Score Spacing Shapes Visual Token Pruning** -- `arXiv:2612.40712v1` -- 2026-12-24 -- cs.CV -- matched: prun
+  - https://arxiv.org/abs/2612.40712
+- **Layer-wise Adaptive Gradient Compression with Generalized Error Estimation** -- `arXiv:2612.40589v1` -- 2026-12-24 -- cs.LG -- matched: quantiz, low-rank, compress
+  - https://arxiv.org/abs/2612.40589
+- **The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache** -- `arXiv:2612.40502v1` -- 2026-12-24 -- cs.LG -- matched: kv cache, compress
+  - https://arxiv.org/abs/2612.40502
+- **SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention** -- `arXiv:2612.40324v1` -- 2026-12-24 -- cs.LG -- matched: kv cache
+  - https://arxiv.org/abs/2612.40324
+- **GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs** -- `arXiv:2612.40315v1` -- 2026-12-24 -- cs.LG -- matched: quantis, compress, mixed precision
+  - https://arxiv.org/abs/2612.40315
+- **Godwit: Burning Model Weights for KV Cache During a Single Generation** -- `arXiv:2612.40182v1` -- 2026-12-24 -- cs.LG -- matched: 
+  - https://arxiv.org/abs/2612.40182
+- **Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference** -- `arXiv:2612.40067v1` -- 2026-12-23 -- cs.LG -- matched: kv cache
+  - https://arxiv.org/abs/2612.40067
+- **OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds** -- `arXiv:2612.39938v1` -- 2026-12-23 -- cs.AI -- matched: prun
+  - https://arxiv.org/abs/2612.39938
+- **Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation** -- `arXiv:2612.39875v1` -- 2026-12-23 -- cs.LG -- matched: quantiz, compress
+  - https://arxiv.org/abs/2612.39875
+- **SPAR: Learning VLM Risk from Structured Peer Agreement** -- `arXiv:2612.39637v1` -- 2026-12-23 -- cs.CV -- matched: compress
+  - https://arxiv.org/abs/2612.39637
+- **The Geometry of Action-Induced Change in World Models** -- `arXiv:2612.39633v1` -- 2026-12-23 -- cs.LG -- matched: low-rank
+  - https://arxiv.org/abs/2612.39633
+- **Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning** -- `arXiv:2612.39602v1` -- 2026-12-23 -- cs.LG -- matched: low-rank
+  - https://arxiv.org/abs/2612.39602
+
+### peft-adapters
+
+- **SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue** -- `arXiv:2612.40932v1` -- 2026-12-24 -- cs.LG -- matched: parameter-efficient
+  - https://arxiv.org/abs/2612.40932
+- **Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs** -- `arXiv:2612.40806v1` -- 2026-12-24 -- cs.AI -- matched: lora
+  - https://arxiv.org/abs/2612.40806
+- **Positional Inference for Stronger Attacks on Language Models** -- `arXiv:2612.39591v1` -- 2026-12-23 -- cs.CL -- matched: lora
+  - https://arxiv.org/abs/2612.39591
+
+### distillation
+
+- **Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition** -- `arXiv:2612.41064v1` -- 2026-12-24 -- cs.LG -- matched: distil
+  - https://arxiv.org/abs/2612.41064
+- **Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices** -- `arXiv:2612.40754v1` -- 2026-12-24 -- cs.CL -- matched: distil
+  - https://arxiv.org/abs/2612.40754
+- **Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?** -- `arXiv:2612.40580v1` -- 2026-12-24 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.40580
+- **Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis** -- `arXiv:2612.40441v1` -- 2026-12-24 -- cs.LG -- matched: distillation, teacher-student
+  - https://arxiv.org/abs/2612.40441
+- **Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention** -- `arXiv:2612.39658v1` -- 2026-12-23 -- cs.CV -- matched: distil
+  - https://arxiv.org/abs/2612.39658
+- **FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving** -- `arXiv:2612.39343v1` -- 2026-12-23 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.39343
+- **ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model** -- `arXiv:2612.39131v1` -- 2026-12-23 -- cs.CL -- matched: distillation
+  - https://arxiv.org/abs/2612.39131
+- **Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery** -- `arXiv:2612.39059v1` -- 2026-12-23 -- cs.CL -- matched: distillation
+  - https://arxiv.org/abs/2612.39059
+- **From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models** -- `arXiv:2612.38979v1` -- 2026-12-23 -- cs.CL -- matched: distil
+  - https://arxiv.org/abs/2612.38979
+- **Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling** -- `arXiv:2612.38896v1` -- 2026-12-23 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.38896
+- **Zero Total Correlation Is Not Enough: Input Routing Complexity, Projected Prefix Learnability, and Blind MI-Block Decomposition for Few-Step Discrete Alignment** -- `arXiv:2612.38539v1` -- 2026-12-23 -- cs.LG -- matched: distil
+  - https://arxiv.org/abs/2612.38539
+- **FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks** -- `arXiv:2612.38512v1` -- 2026-12-23 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.38512
+- **CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation** -- `arXiv:2612.38488v1` -- 2026-12-23 -- cs.LG -- matched: distillation, teacher-student
+  - https://arxiv.org/abs/2612.38488
+- **DASH: Drafting from Activations and State of Hybrids** -- `arXiv:2612.38234v1` -- 2026-12-23 -- cs.LG -- matched: distil
+  - https://arxiv.org/abs/2612.38234
+- **Self-Taught Policy Improvement for Vision-Language Game Agents** -- `arXiv:2612.38204v1` -- 2026-12-23 -- cs.LG -- matched: distillation
+  - https://arxiv.org/abs/2612.38204
+
+### efficient-inference
+
+- **Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs** -- `arXiv:2612.41272v1` -- 2026-12-24 -- cs.LG -- matched: inference efficiency
+  - https://arxiv.org/abs/2612.41272
+- **TorchSpec: A Framework for Disaggregated Speculative Decode Training** -- `arXiv:2612.40677v1` -- 2026-12-24 -- cs.DC -- matched: speculative decoding, throughput, serving
+  - https://arxiv.org/abs/2612.40677
+- **Characterizing and Optimizing LLM Serving on Chiplet GPUs** -- `arXiv:2612.39729v1` -- 2026-12-23 -- cs.DC -- matched: throughput, latency, serving
+  - https://arxiv.org/abs/2612.39729
+- **Fast Touch Processing via Tactile Token Pruning** -- `arXiv:2612.40345v1` -- 2026-12-23 -- cs.AI -- matched: latency
+  - https://arxiv.org/abs/2612.40345
+- **SERESA: Selective Recurrence Restriction for State Space Duality Acceleration** -- `arXiv:2612.39043v1` -- 2026-12-23 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.39043
+- **Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations** -- `arXiv:2612.38926v1` -- 2026-12-23 -- cs.LG -- matched: speculative, latency, serving
+  - https://arxiv.org/abs/2612.38926
+- **Interrogate, Then Read: Selective Observation Access for LLM Agents** -- `arXiv:2612.38798v1` -- 2026-12-23 -- cs.AI -- matched: latency
+  - https://arxiv.org/abs/2612.38798
+- **Linear Indexer: Understanding and Accelerating DeepSeek Sparse Attention** -- `arXiv:2612.38694v1` -- 2026-12-23 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.38694
+- **PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters** -- `arXiv:2612.38485v1` -- 2026-12-23 -- cs.LG -- matched: speculative decoding, drafter, serving
+  - https://arxiv.org/abs/2612.38485
+- **Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding** -- `arXiv:2612.38014v1` -- 2026-12-22 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.38014
+- **Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo** -- `arXiv:2612.37880v1` -- 2026-12-22 -- cs.LG -- matched: latency
+  - https://arxiv.org/abs/2612.37880
+- **Loop or Ask? Where Decision Models Should Spend Extra Compute** -- `arXiv:2612.40766v1` -- 2026-12-22 -- cs.AI -- matched: latency
+  - https://arxiv.org/abs/2612.40766
+
+### evaluation-integrity
+
+- **Auditing LLM-as-a-Judge Biases in Decision Models** -- `arXiv:2612.41429v1` -- 2026-12-24 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.41429
+- **BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests** -- `arXiv:2612.40707v1` -- 2026-12-24 -- cs.CL -- matched: judge
+  - https://arxiv.org/abs/2612.40707
+- **Multilingual LLM Judges Reward Agreement with the Prompt's Language** -- `arXiv:2612.39126v1` -- 2026-12-23 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.39126
+- **Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries** -- `arXiv:2612.38463v1` -- 2026-12-23 -- cs.AI -- matched: llm judge
+  - https://arxiv.org/abs/2612.38463
+- **Learning to Surpass: Training Tool-Using Agents with Anchored Feedback** -- `arXiv:2612.36912v1` -- 2026-12-22 -- cs.AI -- matched: llm judge
+  - https://arxiv.org/abs/2612.36912
+- **Community-Grounded Memory: Cold-Start Personalization for LLM Assistants from User Attributes** -- `arXiv:2612.36431v1` -- 2026-12-22 -- cs.CL -- matched: judge
+  - https://arxiv.org/abs/2612.36431
+- **Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels** -- `arXiv:2612.36354v1` -- 2026-12-22 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.36354
+- **CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks** -- `arXiv:2612.36128v1` -- 2026-12-22 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.36128
+- **Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors** -- `arXiv:2612.35764v1` -- 2026-12-21 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.35764
+- **The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge** -- `arXiv:2612.34382v1` -- 2026-12-21 -- cs.CL -- matched: llm judge, leaderboard
+  - https://arxiv.org/abs/2612.34382
+- **S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed** -- `arXiv:2612.33864v1` -- 2026-12-21 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.33864
+- **Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges** -- `arXiv:2612.33793v1` -- 2026-12-21 -- cs.AI -- matched: llm judge
+  - https://arxiv.org/abs/2612.33793
+- **DomainXiom: Auditable LLM Benchmarks for Closed Domains via Grounded Generation and Expert Interaction** -- `arXiv:2612.33357v1` -- 2026-12-20 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.33357
+- **Learning Soft Constraints from Reversed and Recoverable Preference Pairs** -- `arXiv:2612.33326v1` -- 2026-12-20 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.33326
+- **MGFake: A Multi-Generator Corpus of AI-Written Fake News Across Multiple Domains** -- `arXiv:2612.32198v1` -- 2026-12-19 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.32198
+- **WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR** -- `arXiv:2612.32032v1` -- 2026-12-19 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.32032
+- **THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules** -- `arXiv:2612.30616v1` -- 2026-12-18 -- cs.AI -- matched: llm judge
+  - https://arxiv.org/abs/2612.30616
+- **LLMs Judge You Harshly When You Speak Figuratively** -- `arXiv:2612.29571v2` -- 2026-12-17 -- cs.CL -- matched: judge, annotat
+  - https://arxiv.org/abs/2612.29571
+- **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models** -- `arXiv:2612.29415v1` -- 2026-12-17 -- cs.CL -- matched: llm judge
+  - https://arxiv.org/abs/2612.29415
